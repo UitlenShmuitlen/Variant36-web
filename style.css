@@ -1,0 +1,327 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-image: 
+    linear-gradient(rgba(238, 244, 252, 0.72), rgba(238, 244, 252, 0.78)),
+    url("images/mountains.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 0;
+  color: #19324D;
+  background-color: #EEF4FC;
+  overflow-wrap: anywhere;
+}
+
+h1, h2, a {
+  color: #245A91;
+}
+
+main.page {
+  width: 92%;
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.card {
+  border: 1px solid #94A3B8;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background-color: #FFFFFF;
+  border-radius: 0.5rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+nav a {
+  display: block;
+  padding: 8px 12px;
+  color: inherit;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  text-decoration: none;
+  margin: 0;
+  max-width: 100%;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  text-decoration: underline;
+}
+.card img { display: block; width: 100%; max-width: 18rem; }
+.request-form { background-color: #FFFFFF; border: 1px solid #94A3B8; border-radius: 0.5rem; padding: 1rem; }
+.form-field { margin: 0 0 1rem; }
+.form-field > label { display: block; margin-bottom: 0.35rem; font-weight: bold; }
+.request-form input, .request-form select, .request-form textarea, .request-form button { font: inherit; }
+.request-form select, .request-form input[type="number"], .request-form textarea { width: 100%; padding: 0.6rem; border: 1px solid #64748B; border-radius: 0.35rem; }
+.request-form input[type="range"] { width: 100%; }
+.request-form textarea { resize: vertical; }
+.request-form button { padding: 0.65rem 1rem; border: 2px solid #245A91; border-radius: 0.35rem; background-color: #245A91; color: #FFFFFF; }
+a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, button:focus-visible { outline: 3px solid #C2410C; outline-offset: 3px; }
+.request-form select,
+.request-form input[type="number"],
+.request-form textarea {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #64748B;
+  border-radius: 0.35rem;
+}
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.products > .card {
+  flex: 1 1 16rem;
+  min-width: 0;
+  margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  main.page {
+    padding: 0.75rem;
+  }
+
+  .products > .card {
+    flex-basis: 100%;
+  }
+}
+header,
+footer {
+  width: 92%;
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 1px solid #CBD5E1;
+}
+
+header h1,
+header > p:first-child {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #245A91;
+}
+
+header nav {
+  margin-bottom: 0;
+}
+
+footer {
+  border-top: 1px solid #CBD5E1;
+  color: #475569;
+  font-size: 0.9rem;
+  margin-top: 1rem;
+}
+
+.request-form button {
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.request-form button:hover {
+  background-color: #1A436D;
+  border-color: #1A436D;
+}
+
+.form-field:first-child {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.form-field:first-child > label {
+  width: 100%;
+}
+
+.form-field:first-child input[type="range"] {
+  flex: 1;
+  width: auto;
+}
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: #245A91;
+  box-shadow: 0 8px 16px rgba(36, 90, 145, 0.12);
+}
+/* Наводим порядок в шапке главной страницы */
+header > p {
+  margin: 0;
+}
+
+header > p:first-of-type {
+  width: 100%;
+  color: #475569;
+}
+
+header > p a {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 0.35rem;
+  text-decoration: none;
+  font-weight: bold;
+  border: 1px solid #245A91;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+header > p:nth-of-type(2) a {
+  background-color: #245A91;
+  color: #FFFFFF;
+}
+
+header > p:nth-of-type(2) a:hover {
+  background-color: #1A436D;
+}
+
+header > p:nth-of-type(3) a:hover {
+  background-color: #245A91;
+  color: #FFFFFF;
+}
+
+/* Оформляем контент главной в единую белую карточку */
+main.page:not(:has(.products, .request-form)) {
+  background-color: #FFFFFF;
+  border: 1px solid #94A3B8;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  margin-top: 1rem;
+}
+
+/* Превращаем обычный список на главной в аккуратные теги */
+main.page ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+main.page ul li {
+  background-color: #EEF4FC;
+  border: 1px solid #CBD5E1;
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  font-weight: bold;
+  color: #245A91;
+}
+.hero-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  width: 100%;
+  margin: 1.5rem 0;
+}
+
+.hero-gallery img:first-child {
+  flex: 1 1 100%;
+  width: 100%;
+  height: auto; /* целиком без обрезки */
+  border-radius: 0.5rem;
+  border: 1px solid #CBD5E1;
+}
+
+.hero-gallery img:not(:first-child) {
+  flex: 1 1 calc(50% - 0.75rem);
+  width: calc(50% - 0.75rem);
+  aspect-ratio: 320 / 203;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  border: 1px solid #CBD5E1;
+}
+
+/* Пропорциональное увеличение текста, заголовков и элементов на широком экране */
+@media (min-width: 720px) {
+  main.page:not(:has(.products, .request-form)) {
+    padding: 2rem 2.5rem;
+  }
+
+  main.page:not(:has(.products, .request-form)) h2 {
+    font-size: 1.85rem;
+    margin-top: 0;
+  }
+
+  main.page:not(:has(.products, .request-form)) p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+  }
+
+  main.page:not(:has(.products, .request-form)) button {
+    font-size: 1.05rem;
+    padding: 0.55rem 1.1rem;
+    cursor: pointer;
+  }
+
+  main.page:not(:has(.products, .request-form)) ul li {
+    font-size: 1.15rem;
+    padding: 0.5rem 1.2rem;
+  }
+}
+
+.hero-gallery img {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hero-gallery img:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(36, 90, 145, 0.18);
+}
+/* Пасхалка строго при наведении на слово "Фонарь" */
+.easter-word {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.easter-word img {
+  display: none;
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: 140px;
+  max-width: none;
+  height: auto;
+  border-radius: 0.5rem;
+  border: 2px solid #245A91;
+  background-color: #FFFFFF;
+  padding: 4px;
+  box-shadow: 0 8px 20px rgba(25, 50, 77, 0.25);
+  pointer-events: none;
+  z-index: 100;
+}
+
+.easter-word:hover img {
+  display: block;
+}

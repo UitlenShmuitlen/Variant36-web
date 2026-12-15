@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Форма — Снаряжение рядом · V36</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p>Снаряжение рядом · V36</p>
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="catalog.html">Каталог</a>
+  </nav>
+</header>
+<main class="page">
+  <h1>Заявка на прокат</h1>
+  <p>Учебная форма. Данные пока не сохраняются.</p>
+
+  <form class="request-form" method="get">
+    <p class="form-field">
+      <label for="level">Срок проката</label>
+      <span>1 день</span>
+      <input id="level" name="level" type="range" min="1" max="5" step="1" value="4">
+      <span>5 дней</span>
+    </p>
+
+    <p class="form-field">
+      <label for="notes">Условия поездки</label>
+      <textarea id="notes" name="notes" rows="4" placeholder="Опишите ваши пожелания"></textarea>
+    </p>
+
+    <p class="form-field">
+      <label for="item">Название предмета</label>
+      <select id="item" name="item" required>
+        <option value="">Выберите из списка</option>
+        <option value="item1">Фонарь</option>
+        <option value="item2">Рюкзак</option>
+        <option value="item3">Коврик</option>
+      </select>
+    </p>
+
+    <p class="form-field">
+      <label for="quantity">Количество комплектов</label>
+      <input id="quantity" name="quantity" type="number" min="1" step="1" value="4" required>
+    </p>
+
+    <p>
+      <input id="extra1" name="extra1" type="checkbox" value="yes">
+      <label for="extra1">Нужна упаковка</label>
+    </p>
+
+    <p>
+      <input id="extra2" name="extra2" type="checkbox" value="yes" checked>
+      <label for="extra2">Нужна инструкция</label>
+    </p>
+
+    <p id="status" role="status"></p>
+
+    <button type="submit">Выбрать прокат</button>
+    <p id="result" role="status" aria-live="polite"></p>
+  </form>
+
+  <p><a href="index.html">Назад</a></p>
+</main>
+<footer>
+  <p>Учебный прототип · Вариант 36</p>
+</footer>
+<script src="form.js" defer></script>
+</body>
+</body>
+</html>
