@@ -1,4 +1,4 @@
-const VERSION = "v3";
+const VERSION = "v2";
 const SCOPE = self.registration.scope;
 const CACHE_PREFIX = `variant36-web:${SCOPE}:`;
 const CACHE_NAME = CACHE_PREFIX + VERSION;
