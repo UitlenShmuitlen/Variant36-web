@@ -12,6 +12,7 @@
 <body>
 <header>
   <h1>Снаряжение рядом: прокат туристических товаров · V36</h1>
+  <p>Учебная версия 1</p>
   <nav>
   <a href="catalog.html">Каталог</a>
   <a href="form.html">Форма</a>
@@ -42,5 +43,12 @@
 <footer>
   <p>Учебный прототип · Вариант 36</p>
 </footer>
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("./sw.js").catch((error) => {
+      console.error("Не удалось зарегистрировать service worker:", error);
+    });
+  }
+</script>
 </body>
 </html>
