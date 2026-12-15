@@ -41,3 +41,6 @@ form.addEventListener("submit", function (event) {
   const message = getResult(quantityText, unitValue, extraValue);
   result.textContent = itemName + ". " + message;
 });
+form.addEventListener("input", function () {
+  result.textContent = "";
+});
