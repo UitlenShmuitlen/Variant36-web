@@ -15,10 +15,10 @@ const catalog = [
   },
   {
     position: 3,
-    name: "Коврик",
-    specs: "180 см · 1 комплект",
-    description: "Для остановки и отдыха на природе",
-    image: "images/catalog-mat.jpeg"
+    name: "Космические шахматы",
+    specs: "1200 ₽ · 1 комплект",
+    description: "Настольная игра для двоих",
+    image: "images/catalog-mat.png"
   }
 ];
 
